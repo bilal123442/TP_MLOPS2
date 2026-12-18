@@ -1,0 +1,4 @@
+[core]
+    remote = projects-mlops
+['remote "projects-mlops"']
+    url = D:\dvc-storage
